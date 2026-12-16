@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bodyfromrevere.github.io/Discord-Nitro-Toolkit-2026/sitemap.xml
